@@ -6,6 +6,7 @@
     "Files": [
         {
             "FileName": "blyt/SetBaseNav.bflyt",
+            "PushBackPanes": ["N_Hardware", "N_FlightMode", "N_Sound", "N_DataMng", "N_Controller", "N_Internet", "N_Display", "N_Lock", "N_Sleep", "N_Tv", "N_Player", "N_Ntf", "N_Amiibo", "N_Theme", "N_Mii", "N_Btm"],
             "Patches": [
                 {
                     "PaneName": "N_Sup",
@@ -15,6 +16,10 @@
                     "PaneName": "N_FlightMode",
                     "Position": {
                         "Y": -190
+                    },
+                    "Size": {
+                        "X": 10,
+                        "Y": 100
                     }
                 },
                 {
@@ -50,6 +55,10 @@
                     "PaneName": "N_Internet",
                     "Position": {
                         "Y": -500
+                    },
+                    "Size": {
+                        "X": 10,
+                        "Y": 100
                     }
                 },
                 {
@@ -59,7 +68,7 @@
                     },
                     "Size": {
                         "X": 10,
-                        "Y": 100
+                        "Y": 70
                     }
                 },
                 {
@@ -81,7 +90,7 @@
                     },
                     "Size": {
                         "X": 10,
-                        "Y": 100
+                        "Y": 70
                     }
                 },
                 {
@@ -110,7 +119,7 @@
                     },
                     "Size": {
                         "X": 10,
-                        "Y": 70
+                        "Y": 100
                     }
                 },
                 {

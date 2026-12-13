@@ -61,6 +61,17 @@
             "FileName": "blyt/RdtBtnIconGame.bflyt",
             "Patches": [
                 {
+                    "PaneName": "B_Hit",
+                    "Size": {
+                        "X": 184,
+                        "Y": 184
+                    },
+                    "Scale": {
+                        "X": 1.4285715,
+                        "Y": 1.4285715
+                    }
+                },
+                {
                     "PaneName": "RootPane",
                     "Scale": {
                         "X": 0.7,
@@ -349,10 +360,9 @@
                     "PaneName": "N_Icon_11",
                     "Position": {
                         "X": 460,
-                        "Y": -505,
+                        "Y": -105,
                         "Z": -55
-                    },
-                    "Visible": false
+                    }
                 },
                 {
                     "PaneName": "N_Icon_12",
