@@ -69,6 +69,13 @@
                     }
                 },
                 {
+                    "PaneName": "B_Hit",
+                    "Scale": {
+                        "X": 2.8,
+                        "Y": 1
+                    }
+                },
+                {
                     "PaneName": "P_Pict_00",
                     "UsdPatches": [
                         {
@@ -90,8 +97,23 @@
                                 "1"
                             ],
                             "type": 2
+                        },
+                        {
+                            "PropName": "S_BorderSize",
+                            "PropValues": [
+                                "9"
+                            ],
+                            "type": 2
                         }
-                    ]
+                    ],
+                    "Position": {
+                        "X": -34,
+                        "Y": 34
+                    },
+                    "Size": {
+                        "X": 60,
+                        "Y": 60
+                    }
                 },
                 {
                     "PaneName": "P_Pict_01",
@@ -115,8 +137,23 @@
                                 "1"
                             ],
                             "type": 2
+                        },
+                        {
+                            "PropName": "S_BorderSize",
+                            "PropValues": [
+                                "9"
+                            ],
+                            "type": 2
                         }
-                    ]
+                    ],
+                    "Position": {
+                        "X": 34,
+                        "Y": 34
+                    },
+                    "Size": {
+                        "X": 60,
+                        "Y": 60
+                    }
                 },
                 {
                     "PaneName": "P_Pict_02",
@@ -140,8 +177,23 @@
                                 "1"
                             ],
                             "type": 2
+                        },
+                        {
+                            "PropName": "S_BorderSize",
+                            "PropValues": [
+                                "9"
+                            ],
+                            "type": 2
                         }
-                    ]
+                    ],
+                    "Position": {
+                        "X": -34,
+                        "Y": -34
+                    },
+                    "Size": {
+                        "X": 60,
+                        "Y": 60
+                    }
                 },
                 {
                     "PaneName": "P_Pict_03",
@@ -165,8 +217,23 @@
                                 "1"
                             ],
                             "type": 2
+                        },
+                        {
+                            "PropName": "S_BorderSize",
+                            "PropValues": [
+                                "9"
+                            ],
+                            "type": 2
                         }
-                    ]
+                    ],
+                    "Position": {
+                        "X": 34,
+                        "Y": -34
+                    },
+                    "Size": {
+                        "X": 60,
+                        "Y": 60
+                    }
                 }
             ],
             "Materials": [
@@ -268,11 +335,11 @@
                 {
                     "PaneName": "N_ScrollArea",
                     "Position": {
-                        "Y": 58
+                        "Y": -20
                     },
                     "Size": {
                         "X": 1210,
-                        "Y": 365
+                        "Y": 520
                     },
                     "Visible": false
                 },
